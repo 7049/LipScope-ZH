@@ -48,6 +48,16 @@
 - `progress` 和 `partial` 可省略。中间字幕可分批返回，`done` 必须包含完整、有序且不重叠的字幕数组，允许空数组。
 - 若无法处理，返回 HTTP 错误及 JSON 消息，或在流中以 `{"event":"error","message":"无法完成分析。"}` 结尾。不要向客户端发送内部调试信息。
 
+## 开源致谢与模型来源
+
+感谢以下项目的作者和维护者。
+
+- **中文唇语** · 校正层与 [CNVSRC 2025 VSR](https://github.com/liu12366262626/CNVSRC2025/blob/main/VSR/README_CN.md) 配套，相关研究还包括 [CNVSRC 2024 Baseline](https://github.com/sectum1919/CNVSRC2024Baseline) 和 [Auto-AVSR](https://github.com/mpc001/auto_avsr)。
+- **原声转写** · 评测时通过 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 调用 [Silero VAD](https://github.com/snakers4/silero-vad) 和 [SenseVoiceSmall](https://huggingface.co/FunAudioLLM/SenseVoiceSmall)。
+- **处理与训练** · [FFmpeg](https://ffmpeg.org/) 解码音视频，[MediaPipe](https://github.com/google-ai-edge/mediapipe) 和 [OpenCV](https://github.com/opencv/opencv) 提取口部画面，[PyTorch](https://github.com/pytorch/pytorch) 用于训练校正层。公开权重采用 [SafeTensors](https://github.com/safetensors/safetensors) 格式。
+
+[查看完整的第三方项目清单与许可说明](THIRD_PARTY_NOTICES.md)。上述工具和基础模型不随前端分发。
+
 ## 许可与范围
 
 - 浏览器前端代码和界面资源使用 [Apache-2.0](LICENSE)，详见 [NOTICE](NOTICE)。
