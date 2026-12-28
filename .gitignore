@@ -1,0 +1,13 @@
+# Only the web client and the single reviewed parameter file are tracked.
+*
+!/.gitignore
+!/index.html
+!/screen.css
+!/mark.svg
+!/app.js
+!/cues.js
+!/LICENSE
+!/NOTICE
+!/README.md
+!/weights/
+!/weights/lipscope-zh-ctc-delta-v0.3.0.safetensors

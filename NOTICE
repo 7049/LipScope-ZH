@@ -1,0 +1,7 @@
+LipScope ZH
+Copyright 2026 LipScope ZH contributors
+
+The Apache License, Version 2.0 applies to the web client and its interface assets.
+The parameter file under weights/ is provided separately for non-commercial
+research and comparative evaluation. It is not licensed under Apache-2.0.
+No third-party model, recording, training dataset, or server is distributed here.
