@@ -1,0 +1,11 @@
+# This repository is limited to the web client.
+*
+!/.gitignore
+!/index.html
+!/screen.css
+!/mark.svg
+!/app.js
+!/cues.js
+!/LICENSE
+!/NOTICE
+!/README.md
